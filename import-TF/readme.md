@@ -18,6 +18,12 @@ Importing maps an existing Azure Resource Manager (ARM) resource to a `resource`
 
 ---
 
+### Quick Setup Before Importing (providers.tf)
+
+1. Create a providers.tf file (or add this to the top of main.tf)
+
+   
+
 ## 🚀 Step-by-Step Workflow (`import` Block)
 
 ### 1. Find the Azure Resource ID
