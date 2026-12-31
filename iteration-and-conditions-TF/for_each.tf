@@ -1,19 +1,15 @@
-variable "environments" {
-  type    = set(string)     # set never allows duplicates, so we can use it to ensure unique environment names
-  default = ["dev", "staging", "prod"]
+variable "env_locations" {
+  type = map(string)
+  default = {
+    dev     = "East US"
+    staging = "West US"
+    prod    = "Central US"
+  }
 }
-
-variable "location" {
-  type    = list(string)
-  default = ["East US", "West US", "Central US"]
-}
-
 
 resource "azurerm_resource_group" "rgs" {
-  for_each = var.environments
+  for_each = var.env_locations
 
-  name     = "rg-app-${each.key}"
-  for_each = var.location
-  location = toset("${var.location.key}")
+  name     = "rg-app-${each.key}"     // e.g., "rg-app-dev"
+  location = each.value              // e.g., "East US" for dev
 }
-
