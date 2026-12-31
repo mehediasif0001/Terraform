@@ -1,5 +1,4 @@
 
-[Local & Rendom provider](./terraform-file/main.tf)
 
 # Terraform Learning & Practice 🚀
 
