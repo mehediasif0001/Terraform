@@ -12,3 +12,7 @@
 
 ---
 
+---
+# apply with dynamicBlock
+<img width="1354" height="714" alt="image" src="https://github.com/user-attachments/assets/4b375d9d-1458-4dce-ac25-e885bcc9e6bc" />
+<img width="1864" height="843" alt="image" src="https://github.com/user-attachments/assets/5b6b0f78-8cba-4746-8c8d-483dbb4382f6" />
