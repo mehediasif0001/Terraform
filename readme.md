@@ -21,13 +21,17 @@ A hands-on repository documenting my daily journey learning **Terraform (HCL)** 
 
 ## 📁 Repository Structure
 
-| Folder / File | Description |
-| :--- | :--- |
+| Directory | Description |
+| --- | --- |
 | [`terraform-file/`](./terraform-file) | Initial Terraform configuration (`main.tf`) experimenting with Local and Random providers. |
 | [`terraform-day-1/`](./terraform-day-1) | Day 1 fundamentals and starter Terraform exercises. |
 | [`terraform-day-2/`](./terraform-day-2) | Day 2 configurations building on core Terraform concepts. |
 | [`iteration-and-conditions-TF/`](./iteration-and-conditions-TF) | Practice configurations for Terraform loops (`count`, `for_each`) and conditional expressions. |
-
+| [`Conditional_Expressions/`](./Conditional_Expressions) | Hands-on examples using conditional expressions in Terraform (`condition ? true_val : false_val`). |
+| [`dynamic_block/`](./dynamic_block) | Side-by-side comparison of configuring nested blocks (e.g., NSG rules) with and without `dynamic` blocks. |
+| [`import-TF/`](./import-TF) | Practice importing existing infrastructure into Terraform state using `import` blocks. |
+| [`Learn_Modules_TF/`](./Learn_Modules_TF) | Learning and structuring reusable Terraform modules. |
+| [`terraform-debug/`](./terraform-debug) | Debugging Terraform workflows, logs, and troubleshooting exercises. |
 ---
 
 ## 🛠️ Prerequisites
