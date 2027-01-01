@@ -8,7 +8,7 @@ locals {
   environments = ["dev", "prod"]
   apps         = ["api", "web", "db"]
 
-res_name_v2 = [for env in local.environments : [for app in local.apps : "rg-${env}-${app}"]]
+  res_name_v2 = [for env in local.environments : [for app in local.apps : "rg-${env}-${app}"]]
 }
 
 resource "azurerm_resource_group" "rg-v2" {
