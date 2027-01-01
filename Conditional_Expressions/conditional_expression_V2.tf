@@ -15,6 +15,6 @@ locals {
 
 resource "azurerm_resource_group" "rg-v2" {
     for_each = toset(flatten(local.res_name_v2)) // flatten() collapses it into a single list and toset() converts it into a set for for_each.
-    res_name_v2 = each.value
+    name = each.value
     location = local.location
 }
